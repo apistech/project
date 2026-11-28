@@ -1,22 +1,17 @@
 #EXTM3U
-# Generated: 2026-11-28 07:25:18
+# Generated: 2026-11-28 19:52:04
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1795922717~hmac=e66fed072629c42f7625f73a24eab72c7933d1b8078b74a02b5da95928bd728c
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1795906323-bb34fd8f26f5798027a15ed2370bf342-0-2261f1c1e7f75f789d479f18aed90b28
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795861517-edd5db6603d3232f6a1564199c370849-0-7cf8498f143a91ff220274f4595f1c1f
-
-#EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1795861518-b1bcd0277985f0313786c3abe4b35c6b-0-29df3b5e0673128fc2ee995a59840f40
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795906324-802a2060c610055540678318192f4c99-0-90092069a1d793f95c0fe5f5678532c3
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795861518-2e384e32dc10af6f776d03873319cf59-0-4ce6ce96e6ada68e077359497655ec38
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795906324-772a9376f3a99b7d1d36914d57327540-0-946a6dc212ff1de366b425c5d41c16c5
