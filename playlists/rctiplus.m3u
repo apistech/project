@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-03 14:55:57
+# Generated: 2026-12-04 13:21:07
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://midcache-nt.rctiplus.id/abvia/backstage/manifest.m3u8
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796401266-2bebd648e87de1bc525b24063c92ec28-0-75a180ff7346604132846151b895064c
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796345756~hmac=16d7a8d3f295c3ec42dcf8799e289297988cd08d3c6f93795b4857fa4ae8b3a2
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796426466~hmac=b67919abd465f9c371ff40040ebaf6e3c6bbb6ec9a52c3540f0206c31b0a9843
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796320557-60887224ce364ee66ae1804b4c0960f0-0-e5508dafa153b13ef29356dd09ed9349
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796401266-2c8b433ae6ba459948d53b3df72e63a8-0-ca93f141ac2b72eb47869ed2284776e6
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796320557-0e4e562a4ae687d613993fb35f767fdf-0-b418e214dd3583584699a546ea25dd99
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796401266-f367d29140ac6cf21ae2a3aafd9f71bd-0-50d82649c5be08a6f84c2f805bd23adf
